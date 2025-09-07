@@ -1,0 +1,6 @@
+.cartIconBox {
+    position: fixed;
+    margin-top: 80vh;
+    z-index: 99999;
+    cursor: pointer;
+}

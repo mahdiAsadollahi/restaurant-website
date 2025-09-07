@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: "segeo700";
+    src: url(./assets/fonts/SegeoUI/Segeo.woff);
+}
+
+@font-face {
+    font-family: "inter700";
+    src: url(./assets/fonts/inter/inter.ttf);
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "inter";
+    src: url(./assets/fonts/inter/inter.ttf);
+}
+
+@font-face {
+    font-family: "segeo";
+    src: url(./assets/fonts/SegeoUI/Segeo.woff);
+}
+
+body {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}

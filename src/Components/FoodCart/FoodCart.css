@@ -1,0 +1,20 @@
+.starBox {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.star:hover {
+    color: yellow;
+}
+
+.headerFoodCart {
+    font-weight: 700;
+}
+
+.paraFoodCart {
+    font-weight: 400;
+}
+.priceParaFoodCart {
+    font-weight: 600;
+}

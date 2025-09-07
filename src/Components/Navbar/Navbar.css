@@ -1,0 +1,32 @@
+.logoText {
+    display: flex;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.mobileVMenu {
+    display: flex;
+    justify-content: space-between;
+    padding: 2% 5%;
+}
+
+.menuList {
+    display: none;
+    background-color: #e9e9e9;
+    margin: 1% 5%;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.menuList>li {
+    padding: 5px 0;
+    color: #3C3C3C;
+    border-bottom: 0px solid #FCC647;
+    transition: 150ms;
+    width: fit-content;
+}
+
+.menuList>li:hover {
+    border-bottom: 1px solid #FCC647;
+    color: #FCC647;
+}

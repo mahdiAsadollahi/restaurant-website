@@ -1,0 +1,10 @@
+.bodyContact {
+    background-image: url(../../assets/images/bg2.jpg);
+    background-size: cover;
+}
+.loginPageFormHeader {
+    font-weight: 600;
+}
+.loginFormPara {
+    font-weight: 400;
+}

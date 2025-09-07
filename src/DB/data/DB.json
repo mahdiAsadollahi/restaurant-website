@@ -1,0 +1,665 @@
+{
+  "users": [
+    {
+      "username": "mahdi asadollahi",
+      "email": "mahdiasadollahi@gmail.com",
+      "password": "mahdi12345M",
+      "phone": "09305617368",
+      "cart": [],
+      "messages": [],
+      "id": 1
+    },
+    {
+      "username": "meysam",
+      "email": "meysam@gmail.com",
+      "password": "meYsam12345",
+      "phone": "09157578262",
+      "cart": [],
+      "messages": [],
+      "id": 2
+    },
+    {
+      "username": "alireza ahmadi",
+      "email": "alirezaahmadi0356@gmail.com",
+      "password": "alireza123456",
+      "phone": "09300000000",
+      "cart": [],
+      "messages": [],
+      "id": 3
+    },
+    {
+      "username": "mina mohammadi",
+      "email": "minamohammadi@gmail.com",
+      "password": "mina123456",
+      "phone": "09300000000",
+      "cart": [],
+      "messages": [],
+      "id": 4
+    },
+    {
+      "username": "kazem jabari",
+      "email": "kazemjabari12@gmail.com",
+      "password": "kazem123456",
+      "phone": "09300000000",
+      "cart": [],
+      "messages": [],
+      "id": 5
+    },
+    {
+      "username": "farzane gholami",
+      "email": "frzngh@gmail.com",
+      "phone": "09300000001",
+      "password": "frzn12345",
+      "cart": [],
+      "messages": [],
+      "id": 6
+    },
+    {
+      "username": "gholam",
+      "email": "gholammajlesi@gmail.com",
+      "phone": "09150000000",
+      "password": "gholam12345",
+      "cart": [],
+      "messages": [],
+      "id": 7
+    },
+    {
+      "username": "mobina",
+      "email": "mobina@gmail.com",
+      "phone": "09300000000",
+      "password": "mobina12345",
+      "cart": [],
+      "messages": [],
+      "id": 8
+    },
+    {
+      "username": "morteza",
+      "email": "morteza@gmail.com",
+      "phone": "09300000000",
+      "password": "morteza12345",
+      "cart": [],
+      "messages": [],
+      "id": 9
+    },
+    {
+      "username": "hossein",
+      "email": "hossein@gmail.com",
+      "phone": "09300000000",
+      "password": "hossein12345",
+      "cart": [],
+      "messages": [],
+      "id": 10
+    },
+    {
+      "username": "ali",
+      "email": "ali@gmail.com",
+      "phone": "09300000000",
+      "password": "alii123456",
+      "cart": [],
+      "messages": [],
+      "id": 11
+    }
+  ],
+  "products": [
+    {
+      "image": "/1.png",
+      "name": "Margherita Pizza",
+      "description": "a classic pizza with tomato sauce, mozzarella cheese, basil, and olive oil.",
+      "quantity": 8,
+      "price": 11.3,
+      "star": 5,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        },
+        {
+          "id": 4,
+          "userName": "mohammad amin",
+          "comment": "آقای راد اگه اومدین اینجا لطفا به کامنتا گیر ندین حوصله نداشتم دیگه 😥"
+        }
+      ],
+      "id": 1
+    },
+    {
+      "id": 2,
+      "image": "/2.png",
+      "name": "Pepperoni Pizza",
+      "description": "a pizza topped with tomato sauce, mozzarella cheese, and slices of pepperoni .",
+      "quantity": 8,
+      "price": 12.72,
+      "star": 3,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        },
+        {
+          "id": 4,
+          "userName": "mohammad amin",
+          "comment": "آقای راد اگه اومدین اینجا لطفا به کامنتا گیر ندین حوصله نداشتم دیگه 😥"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "image": "/3.png",
+      "name": "Hawaiian Pizza",
+      "description": "a pizza with tomato sauce, mozzarella cheese, ham, and pineapple, known for its sweet and savory flavor combination",
+      "quantity": 13,
+      "price": 13.2,
+      "star": 5,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        },
+        {
+          "id": 4,
+          "userName": "mohammad amin",
+          "comment": "آقای راد اگه اومدین اینجا لطفا به کامنتا گیر ندین حوصله نداشتم دیگه 😥"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "image": "/4.png",
+      "name": "BBQ Chicken Pizza",
+      "description": "a pizza with barbecue sauce, mozzarella cheese, grilled chicken, onions, and bell peppers",
+      "quantity": 6,
+      "price": 15.53,
+      "star": 5,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        },
+        {
+          "id": 4,
+          "userName": "mohammad amin",
+          "comment": "آقای راد اگه اومدین اینجا لطفا به کامنتا گیر ندین حوصله نداشتم دیگه 😥"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "image": "/5.png",
+      "name": "Supreme Pizza",
+      "description": "a mixed-topping pizza including tomato sauce, mozzarella cheese, chicken, mushrooms, olives, onions, and bell peppers.",
+      "quantity": 14,
+      "price": 14.72,
+      "star": 3,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        },
+        {
+          "id": 4,
+          "userName": "mohammad amin",
+          "comment": "آقای راد اگه اومدین اینجا لطفا به کامنتا گیر ندین حوصله نداشتم دیگه 😥"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "image": "/6.png",
+      "name": "Veggie Pizza",
+      "description": "a pizza with tomato sauce, mozzarella cheese, and a variety of fresh vegetables such as bell peppers, mushrooms, and olives.",
+      "quantity": 9,
+      "price": 12.93,
+      "star": 4,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        },
+        {
+          "id": 4,
+          "userName": "mohammad amin",
+          "comment": "آقای راد اگه اومدین اینجا لطفا به کامنتا گیر ندین حوصله نداشتم دیگه 😥"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "image": "/7.png",
+      "name": "Buffalo Chicken Pizza",
+      "description": "a pizza with buffalo sauce, mozzarella chesse, spicy buffalo chicken, and fresh herbs like basil.",
+      "quantity": 12,
+      "price": 15.83,
+      "star": 5,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        },
+        {
+          "id": 4,
+          "userName": "mohammad amin",
+          "comment": "آقای راد اگه اومدین اینجا لطفا به کامنتا گیر ندین حوصله نداشتم دیگه 😥"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "image": "/8.png",
+      "name": "Meat Lovers Pizza",
+      "description": "a pizza loaded with tomato sauce, mozzarella cheese, assorted meats like pepperoni, sausage, bacon, and ham.",
+      "quantity": 11,
+      "price": 14.22,
+      "star": 4,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        },
+        {
+          "id": 4,
+          "userName": "mohammad amin",
+          "comment": "آقای راد اگه اومدین اینجا لطفا به کامنتا گیر ندین حوصله نداشتم دیگه 😥"
+        }
+      ]
+    },
+    {
+      "image": "/22.png",
+      "name": "hamburger",
+      "description": "It is a delicious hamburger, please buy it",
+      "quantity": 15,
+      "price": 7.31,
+      "star": 5,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        },
+        {
+          "id": 4,
+          "userName": "mohammad amin",
+          "comment": "آقای راد اگه اومدین اینجا لطفا به کامنتا گیر ندین حوصله نداشتم دیگه 😥"
+        }
+      ],
+      "id": 9
+    },
+    {
+      "name": "Neapolitan Style Pizza",
+      "description": "Neapolitan is the original pizza. This delicious pie dates all the way back to the 18th century in Naples, Italy. During this time, the poorer citizens of this seaside city frequently purchased food that was cheap and could be eaten quickly. Luckily for them, Neapolitan pizza was affordable and readily available through numerous street vendors.",
+      "quantity": 4,
+      "price": 8.43,
+      "image": "/14.png",
+      "id": 10,
+      "star": 4,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        },
+        {
+          "id": 4,
+          "userName": "mohammad amin",
+          "comment": "آقای راد اگه اومدین اینجا لطفا به کامنتا گیر ندین حوصله نداشتم دیگه 😥"
+        }
+      ]
+    },
+    {
+      "name": "Chicago Style Pizza",
+      "description": "Chicago pizza, also called deep-dish pizza, gets its name from the city it was invented in. During the early 1900s, Italian immigrants in the windy city were searching for something similar to the Neapolitan pizza that they knew and loved. Instead of imitating the notoriously thin pie, Ike Sewell had something else in mind. He created a pizza with a thick crust that had raised edges, similar to a pie, and ingredients in reverse, with slices of mozzarella lining the dough followed by meat and vegetables, and then topped with a can of crushed tomatoes. This original creation led Sewell to create the now-famous chain restaurant, Pizzeria Uno.",
+      "quantity": 2,
+      "price": 11.3,
+      "image": "/15.png",
+      "id": 11,
+      "star": 4,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        },
+        {
+          "id": 4,
+          "userName": "mohammad amin",
+          "comment": "آقای راد اگه اومدین اینجا لطفا به کامنتا گیر ندین حوصله نداشتم دیگه 😥"
+        }
+      ]
+    },
+    {
+      "name": "New York Style Pizza",
+      "description": "With its characteristic large, foldable slices and crispy outer crust, New York pizza is one of America’s most famous regional pizza types. Originally a variation of Neapolitan pizza, the New York slice has taken on fame all its own, with some saying its unique flavor has to do with the minerals present in New York’s tap water supply.",
+      "quantity": 11,
+      "price": 4.22,
+      "image": "/16.png",
+      "id": 12,
+      "star": 4,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        },
+        {
+          "id": 4,
+          "userName": "mohammad amin",
+          "comment": "آقای راد اگه اومدین اینجا لطفا به کامنتا گیر ندین حوصله نداشتم دیگه 😥"
+        }
+      ]
+    },
+    {
+      "name": "Sicilian Style Pizza",
+      "description": "Sicilian pizza, also known as \"sfincione,\" provides a thick cut of pizza with pillowy dough, a crunchy crust, and robust tomato sauce. This square-cut pizza is served with or without cheese, and often with the cheese underneath the sauce to prevent the pie from becoming soggy. Sicilian pizza was brought to America in the 19th century by Sicilian immigrants and became popular in the United States after the Second World War. ",
+      "quantity": 9,
+      "price": 9.61,
+      "image": "/16.png",
+      "id": 13,
+      "star": 4,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        },
+        {
+          "id": 4,
+          "userName": "mohammad amin",
+          "comment": "آقای راد اگه اومدین اینجا لطفا به کامنتا گیر ندین حوصله نداشتم دیگه 😥"
+        }
+      ]
+    },
+    {
+      "name": "Greek Style Pizza",
+      "description": "Greek pizza was created by Greek immigrants who came to America and were introduced to Italian pizza. Greek pizza, trendy in the New England states, features a thick and chewy crust cooked in shallow, oiled pans, resulting in a nearly deep-fried bottom. While this style has a crust that is puffier and chewier than thin crust pizzas, it’s not quite as thick as a deep-dish or Sicilian crust. ",
+      "quantity": 7,
+      "price": 6.61,
+      "image": "/17.png",
+      "id": 14,
+      "star": 4,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        },
+        {
+          "id": 4,
+          "userName": "mohammad amin",
+          "comment": "آقای راد اگه اومدین اینجا لطفا به کامنتا گیر ندین حوصله نداشتم دیگه 😥"
+        }
+      ]
+    },
+    {
+      "image": "/25.png",
+      "name": "California Style Pizza",
+      "description": "California pizza, or gourmet pizza, is known for its unusual ingredients. This pizza got its start back in the late 1970s when Chef Ed LaDou began experimenting with pizza recipes in the classic Italian restaurant, Prego. He created a pizza with mustard, ricotta, pate, and red pepper, and by chance, served it to Wolfgang Puck. Impressed with LaDou’s innovative pie, Puck invited him to be the head pizza chef at his restaurant. It was here that LaDou came up with over 250 unique pizza recipes that eventually formed the menu of the chain restaurant California Pizza Kitchen.",
+      "quantity": 3,
+      "price": 12,
+      "star": 5,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        }
+      ],
+      "id": 15
+    },
+    {
+      "image": "/24.png",
+      "name": "Detroit Style Pizza",
+      "description": "Reflecting the city’s deep ties to the auto industry, Detroit pizza was originally baked in a square automotive parts pan in the 1940s. Detroit pizza is first topped with pepperoni, followed by brick cheese (a semi-hard cheese named after the bricks used to press the curds) which is spread to the very edges of the pan, yielding a caramelized cheese perimeter. The sauce is then spooned over the pizza, an order similar to Chicago pizza. This pizza features a thick, extra-crispy crust that is tender and airy on the inside. ",
+      "quantity": 3,
+      "price": 11.21,
+      "id": 16,
+      "star": 5,
+      "comments": [
+        {
+          "id": 1,
+          "userName": "ali",
+          "comment": "حوصله ندارم کامنت فکر کنم بزارم"
+        },
+        {
+          "id": 2,
+          "userName": "mohammadreza",
+          "comment": "محصولاتتون خیلی تعریفیم نداره"
+        },
+        {
+          "id": 3,
+          "userName": "مهدی",
+          "comment": "البته که سایت انگلیسیه ولی کامنتا فارسی "
+        },
+        {
+          "id": 4,
+          "userName": "mohammad amin",
+          "comment": "آقای راد اگه اومدین اینجا لطفا به کامنتا گیر ندین حوصله نداشتم دیگه 😥"
+        },
+        {
+          "id": 4,
+          "userName": "hasan",
+          "comment": "بدترین غذایی بود که تو زندگیم خوردم واقعا افتضاح بود"
+        }
+      ]
+    }
+  ],
+  "admins": [
+    {
+      "id": 1,
+      "adminName": "Mahdi.as",
+      "email": "mahdiasadollahi04@gmail.com",
+      "password": "mahdiM12345"
+    }
+  ],
+  "tickets": [
+    {
+      "username": "ali mohammadi",
+      "userEmail": "aliMhmd045@gmail.com",
+      "title": "My food has not been sent",
+      "message": "Hello, I ordered today, but after 3 hours, it still hasn't been shipped. Please follow up",
+      "date": "April 9, 2023",
+      "id": 1
+    },
+    {
+      "username": "reza khazai",
+      "userEmail": "rzaakhazayi83@gmail.com",
+      "title": "Error in login page",
+      "message": "Hello, I want to log in to the site, but it gives me an error ",
+      "date": "June 23, 2023",
+      "id": 2
+    },
+    {
+      "username": "mohammad amin saedi rad",
+      "userEmail": "mohammadaminsaedirad@gmail.com",
+      "title": "Pagination",
+      "message": "The pagination of the site does not work and I cannot see the rest of the products on the site",
+      "date": "October 2, 2023",
+      "id": 3
+    },
+    {
+      "username": "meysam asadollahi",
+      "userEmail": "meysamAS@gmail.com",
+      "title": "newsletter",
+      "message": "The site newsletter is not working for me",
+      "date": "March 16, 2023",
+      "id": 4
+    },
+    {
+      "username": "qadir yolme",
+      "userEmail": "qadirYolme@gmail.com",
+      "title": "Discount",
+      "message": "Excuse me, when do you apply the discounts on your products",
+      "date": "August 11, 2023",
+      "id": 5
+    },
+    {
+      "username": "hossein",
+      "userEmail": "hiise9asdchs@gmail.com",
+      "title": "request",
+      "message": "hello my god , please kill me, i want death for you",
+      "date": "October 04, 2023",
+      "id": 6
+    }
+  ],
+  "disks": [
+    {
+      "name": "disk1",
+      "mountTo": "uploads"
+    }
+  ]
+}

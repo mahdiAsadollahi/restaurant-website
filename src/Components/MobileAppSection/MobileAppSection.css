@@ -1,0 +1,13 @@
+.headerMobileAppSec {
+    font-weight: 700;
+}
+
+.paraMobileAppSec {
+    font-weight: 400;
+}
+
+.mobileImage {
+    position: relative;
+    left: -2vw;
+    top: 2vh;
+}

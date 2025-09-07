@@ -1,0 +1,59 @@
+.top-lable {
+    font-weight: 600;
+    color: #F4B41B;
+    background-color: #FFF2D4;
+    padding: 10px;
+    border-radius: 15px;
+    width: fit-content;
+}
+
+.text {
+    font-weight: 700;
+    color: #3C3C3C;
+}
+
+.text span {
+    color: #FFC12F;
+}
+
+.paragraph {
+    font-weight: 400;
+    color: #667085;
+}
+
+.start-btn {
+    font-weight: 500;
+    padding: 10px 15px;
+    border-radius: 50px;
+}
+
+.info-btn {
+    color: #3C3C3C;
+    font-weight: 500;
+}
+
+.imageContainer {
+    z-index: 1;
+    position: relative;
+}
+
+.main-conteiner {
+    display: flex;
+    align-items: center;
+    background-color: unset;
+    margin-left: 4%;
+}
+
+@media (min-width: 768px) {
+    .imageContainer {
+        z-index: 1;
+        position: relative;
+    }
+
+    .main-conteiner {
+        display: flex;
+        align-items: center;
+        background-color: unset;
+        margin-left: 4%;
+    }
+}

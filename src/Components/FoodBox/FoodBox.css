@@ -1,0 +1,8 @@
+.pagination-text {
+    font-weight: 700;
+    color: #667085;
+}
+.activePagination {
+    color: white;
+    background-color: #FEB918;
+}

@@ -1,0 +1,20 @@
+.top-lable {
+    font-weight: 600;
+    color: #F4B41B;
+    background-color: #FFF2D4;
+    padding: 10px;
+    border-radius: 15px;
+    width: fit-content;
+}
+
+.headerForBanner {
+    font-weight: 700;
+}
+
+.paraForBanner {
+    font-weight: 400;
+}
+
+.btnBanner {
+    font-weight: 600;
+}
